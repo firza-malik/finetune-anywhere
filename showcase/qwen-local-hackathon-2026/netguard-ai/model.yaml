@@ -25,14 +25,11 @@ one_liner: >
 
 # 2. QWEN MODEL AND LOCAL RUNTIME
 
-base_model: "Qwen2.5-1.5B-Instruct"
-
+base_model: "Qwen2.5-3B-Instruct"
 training_tool: "none"
 training_platform: "none"
 method: "none"
-
 runtime: "Ollama"
-
 # Fill with actual tested hardware before submission
 hardware_tested: ""
 
