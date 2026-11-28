@@ -8,6 +8,7 @@
 
 project_name: "NetGuard AI"
 slug: "netguard-ai"
+repo_link: "https://github.com/firza-malik/NetGuardAI"
 event: "qwen-local-hackathon-2026"
 
 members:
